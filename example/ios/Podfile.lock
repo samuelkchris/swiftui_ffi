@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - swiftui_ffi (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - swiftui_ffi (from `.symlinks/plugins/swiftui_ffi/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  swiftui_ffi:
+    :path: ".symlinks/plugins/swiftui_ffi/ios"
+
+SPEC CHECKSUMS:
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  swiftui_ffi: c2b5ce2e1e78b33155ab4f947f88f5aa3b5e4ccd
+
+PODFILE CHECKSUM: 3c63482e143d1b91d2d2560aee9fb04ecc74ac7e
+
+COCOAPODS: 1.16.2
